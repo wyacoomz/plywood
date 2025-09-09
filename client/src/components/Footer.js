@@ -3,8 +3,8 @@ import styled from 'styled-components';
 import { FaPhone, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 
 const FooterContainer = styled.footer`
-  background: #333;
-  color: white;
+  background: var(--primary-color);
+  color: var(--white);
   padding: 3rem 5% 1rem;
 `;
 
@@ -19,7 +19,7 @@ const FooterContent = styled.div`
 const FooterSection = styled.div`
   h3 {
     margin-bottom: 1rem;
-    color: #d32f2f;
+    color: var(--secondary-color);
   }
 `;
 
@@ -35,7 +35,22 @@ const FooterBottom = styled.div`
   margin-top: 2rem;
   padding-top: 1rem;
   text-align: center;
-  color: #ccc;
+  color: #bdc3c7;
+`;
+
+const QuickLinks = styled.ul`
+  list-style: none;
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+
+  a {
+    color: var(--white);
+    &:hover {
+      color: var(--secondary-color);
+    }
+  }
 `;
 
 const Footer = () => {
@@ -65,11 +80,11 @@ const Footer = () => {
         
         <FooterSection>
           <h3>Quick Links</h3>
-          <ul style={{ listStyle: 'none' }}>
-            <li style={{ marginBottom: '0.5rem' }}><a href="/products">Products</a></li>
-            <li style={{ marginBottom: '0.5rem' }}><a href="/contact">Contact</a></li>
-            <li style={{ marginBottom: '0.5rem' }}><a href="/">Home</a></li>
-          </ul>
+          <QuickLinks>
+            <li><a href="/products">Products</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/">Home</a></li>
+          </QuickLinks>
         </FooterSection>
       </FooterContent>
       

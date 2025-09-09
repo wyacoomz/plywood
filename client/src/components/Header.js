@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import { FaBars, FaTimes } from 'react-icons/fa';
 
 const HeaderContainer = styled.header`
-  background: white;
+  background: var(--white);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
   position: sticky;
   top: 0;
@@ -28,7 +28,7 @@ const Nav = styled.nav`
 const Logo = styled(Link)`
   font-size: 1.5rem;
   font-weight: 700;
-  color: #d32f2f;
+  color: var(--primary-color);
 `;
 
 const NavLinks = styled.div`
@@ -42,7 +42,7 @@ const NavLinks = styled.div`
     right: ${({ isOpen }) => (isOpen ? '0' : '-100%')};
     width: 100%;
     height: calc(100vh - 70px);
-    background: white;
+    background: var(--white);
     flex-direction: column;
     justify-content: flex-start;
     padding-top: 2rem;
@@ -51,12 +51,12 @@ const NavLinks = styled.div`
 `;
 
 const NavLink = styled(Link)`
-  color: #333;
+  color: var(--text-color);
   font-weight: 500;
   transition: color 0.3s ease;
 
   &:hover {
-    color: #d32f2f;
+    color: var(--secondary-color);
   }
 `;
 
@@ -64,7 +64,7 @@ const MobileMenuButton = styled.button`
   display: none;
   background: none;
   font-size: 1.5rem;
-  color: #333;
+  color: var(--text-color);
 
   @media (max-width: 768px) {
     display: block;
